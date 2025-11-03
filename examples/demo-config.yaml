@@ -1,0 +1,5 @@
+cache_ttl: 30
+providers:
+  - type: static
+    name: local-static
+    path: examples/data/static-metrics.yaml

@@ -1,0 +1,29 @@
+- name: http_requests_total
+  value: 120
+  timestamp: 2024-05-01T10:00:00
+  labels:
+    env: prod
+    region: us-east-1
+  source: service-a
+- name: http_requests_total
+  value: 95
+  timestamp: 2024-05-01T10:00:00
+  labels:
+    env: prod
+    region: eu-west-1
+  source: service-b
+- name: cpu_usage_percent
+  value: 67.4
+  timestamp: 2024-05-01T10:00:00
+  labels:
+    env: prod
+    region: us-east-1
+  source: service-a
+- name: cpu_usage_percent
+  value: 45.2
+  timestamp: 2024-05-01T10:00:00
+  labels:
+    env: staging
+    region: us-east-1
+  source: service-a
+

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unified-production-metrics-virtualization-layer"
+version = "0.1.0"
+description = "Composable virtualization layer that federates production metrics across monitoring backends."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Unified Metrics Team"}]
+dependencies = [
+    "typer>=0.9.0",
+    "pyyaml>=6.0",
+    "requests>=2.31.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+umvl = "umvl.cli:app"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
